@@ -1,0 +1,2 @@
+New content using w+
+Appending with a+
